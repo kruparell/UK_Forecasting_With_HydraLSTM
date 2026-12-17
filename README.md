@@ -90,11 +90,8 @@ Model files follow the pattern:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/hydra-lstm-reservoir.git
-cd hydra-lstm-reservoir
-
-# Install dependencies
-pip install -r requirements.txt
+git clone https://github.com/kruparell/UK_Forecasting_With_HydraLSTM.git
+cd UK_Forecasting_With_HydraLSTM
 ```
 
 **Requirements**:
@@ -156,21 +153,19 @@ Catchments are divided based on reservoir influence:
 
 ## Project Status
 
-**In Development** - Initial commit for ongoing research
-
-This is an active research project. A manuscript is in preparation.
+Code accompanying the preprint *Do reservoir-influenced gauges need explicit consideration in machine learning models? A case study with Hydra-LSTM* ([EGUsphere / HESS Discussions](https://doi.org/10.5194/egusphere-2026-2909)).
 
 ## Citation
 
-If you use this code in your research, please cite:
+If you use this code in your research, please cite the accompanying preprint (or use the **Cite this repository** button on GitHub):
 
 ```bibtex
-@misc{hydra_lstm_reservoir_2025,
-  author = {Karan Ruparell},
-  title = {Hydra-LSTM for Reservoir-Influenced Streamflow Prediction},
-  year = {2025},
-  publisher = {GitHub},
-  url = {https://github.com/yourusername/hydra-lstm-reservoir}
+@article{ruparell2026reservoirs,
+  title   = {Do reservoir-influenced gauges need explicit consideration in machine learning models? A case study with Hydra-LSTM},
+  author  = {Ruparell, Karan and Yamazaki, Dai and Hunt, Kieran and Cloke, Hannah and Prudhomme, Christel and Pappenberger, Florian and Chantry, Matthew},
+  journal = {EGUsphere},
+  year    = {2026},
+  doi     = {10.5194/egusphere-2026-2909}
 }
 ```
 
@@ -201,14 +196,15 @@ This code has an MIT open license
 ## Contact
 
 For questions or collaboration:
-- **Email**: Karan.ruparell2@pgr.reading.ac.uk
-- **Issues**: [GitHub Issues](https://github.com/yourusername/hydra-lstm-reservoir/issues)
+- **Email**: `k.ruparell2@pgr.reading.ac.uk`
+- **Issues**: [GitHub Issues](https://github.com/kruparell/UK_Forecasting_With_HydraLSTM/issues)
 
 ## Acknowledgments
 
 - CAMELS-GB dataset providers (Coxon et al.)
+- JSPS Summer Programme & Yamazaki Lab (The University of Tokyo)
 - AFESP DTP Programme
-- Supervisors: Kieran M. R. Hunt, Hannah L. Cloke,
+- Supervisors: Dai Yamazaki, Kieran M. R. Hunt, Hannah L. Cloke,
   Christel Prudhomme, Florian Pappenberger, Matthew Chantry
 
 ---
